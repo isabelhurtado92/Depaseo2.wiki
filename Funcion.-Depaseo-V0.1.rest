@@ -1,0 +1,23 @@
+* Java Spring
+* Application.properties: mongoDB and H2
+* Java classes JPA 1:n
+> User <> Route (@Entity H2) 1:n bidirectional
+> Route <> RouteImage (@Document MongoDB) 1:1 birectional
+> User <> UserImage (@Document MongoDB) 1:1 birectional
+* Rest Controller (User and Route)
+> User - CRUD
+> Create user
+> Reader user
+> Delete user
+> Update user
+* Route - CRUD
+> Create route
+> Reader route
+> Delete route
+> Update route
+* Upload Image
+> * Add Image:
+> upload image option (Route to mongoDB)
+> 1:1 - bidirectional (RouteImage <> Route)
+> upload image option (User to mongoDB)
+> 1:1 - bidirectional (UserImage <> User)
